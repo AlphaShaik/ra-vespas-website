@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>RA VESPAS | Used Vespas in Cape Town</title>
+<meta name="description" content="Used Vespa scooters in Cape Town. See the line-up, learn the six places to check before you buy, and arrange a time to come and see one.">
+<meta name="robots" content="noindex"><!-- remove at launch -->
+<meta name="theme-color" content="#0c2238">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,400..900&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css?v=7">
+<script>document.documentElement.classList.add('js'); try { if (sessionStorage.getItem('ra-intro') || matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('no-intro'); } catch (e) {}</script>
+</head>
+<body>
+<a class="skip" href="#lineup">Skip to the scooters</a>
+<canvas id="world" aria-hidden="true"></canvas>
+
+<div id="intro" role="dialog" aria-modal="true" aria-label="Start the site">
+  <div class="lamp" aria-hidden="true"><i></i></div>
+  <div class="intro-in">
+    <p class="intro-name">RA VESPAS</p>
+    <p>Used Vespas, Cape Town</p>
+    <div class="row"><button class="btn ink" id="startLoud">Start the engine</button><button class="btn line" id="startQuiet">Start quietly</button></div>
+  </div>
+</div>
+
+<header class="bar" id="bar">
+  <a class="logo" href="#top" aria-label="RA VESPAS, back to the top"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="26" fill="#ffc629" stroke="#fff" stroke-width="6"/><path d="M19 39c4-11 12-16 23-16" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/></svg><span>RA VESPAS</span></a>
+  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main"><a href="#lineup">Line-up</a><a href="#checks">Six checks</a><a href="#how">How it works</a><a href="#questions">Questions</a><a href="#contact" class="nav-cta">Ask about one</a></nav>
+</header>
+
+<main id="top">
+  <section class="hero" data-key="hero">
+    <div class="hero-in">
+      <h1 aria-label="Somebody loved it first."><span class="ln" aria-hidden="true">Somebody</span><span class="ln" aria-hidden="true">loved it</span><span class="ln" aria-hidden="true">first.</span></h1>
+      <div class="hero-low"><p class="lead">Used Vespas in Cape Town. This one is looking for a rider, so scroll and take it along the coast.</p>
+      <div class="row"><span class="mag" data-mag><a class="btn ink" href="#lineup">See the line-up</a></span></div></div>
+    </div>
+  </section>
+
+  <section class="lineup" id="lineup" data-key="lineup">
+    <div class="board">
+      <h2>The line-up</h2>
+      <p class="hint-line" id="lineHint">Point at a scooter to see its colour on the road.</p>
+      <ul class="stock" id="stock"></ul>
+    </div>
+  </section>
+
+  <section class="checks" id="checks">
+    <div class="checks-head" data-key="checks0"><h2>Six places to look before you buy</h2><p class="lead">On any used Vespa, ours included. We've pulled over so you can take your time.</p></div>
+    <ol class="check-list">
+      <li data-key="c1"><div class="note"><h3>Floor and leg shield</h3><p>The body is pressed steel, so rust matters. Lift the mat and look underneath the floor.</p></div></li>
+      <li data-key="c2"><div class="note"><h3>Engine and belt</h3><p>Ask for a cold start. On an automatic, ask when the drive belt was last replaced.</p></div></li>
+      <li data-key="c3"><div class="note"><h3>Tyres</h3><p>Four digits on the sidewall give the week and year each tyre was made. 2324 means week 23 of 2024.</p></div></li>
+      <li data-key="c4"><div class="note"><h3>Lights and brakes</h3><p>Try every light, the hooter and both brakes before you ride.</p></div></li>
+      <li data-key="c5"><div class="note"><h3>Numbers and papers</h3><p>The VIN and engine number on the scooter must match the registration certificate.</p></div></li>
+      <li data-key="c6"><div class="note"><h3>Service history</h3><p>Ask for stamps or invoices. No history isn't always a no, but it should change the price.</p></div></li>
+    </ol>
+  </section>
+
+  <section class="how" id="how" data-key="how">
+    <div class="how-pin"><div class="signs" id="signs">
+      <h2 class="how-title">Three stops and it's yours</h2>
+      <div class="sign"><b>1</b><h3>Pick one</h3><p>Tell us which scooter you like. We'll tell you what we know about it.</p></div>
+      <div class="sign"><b>2</b><h3>Come and see it</h3><p>We'll agree a time in Cape Town. Bring the six checks and ask anything.</p></div>
+      <div class="sign"><b>3</b><h3>Put it in your name</h3><p>Once you've bought it, you have 21 days to register it at a licensing office.</p></div>
+    </div></div>
+  </section>
+
+  <section class="faq" id="questions" data-key="faq">
+    <div class="faq-in">
+      <h2 class="lit" id="lit">Anything still in the dark?</h2>
+      <div class="qa-list">
+        <div class="qa"><h3><button aria-expanded="false" aria-controls="q1">What licence do I need?<i></i></button></h3><div class="ans" id="q1"><div><p>A motorcycle licence. You can apply for a learner's from age 16 for engines up to 125cc, and from 18 for anything bigger. A learner may not carry a passenger. The rules are on the <a href="https://www.gov.za/services/driving-licence/apply-learners-licence">government's learner's licence page</a>.</p></div></div></div>
+        <div class="qa"><h3><button aria-expanded="false" aria-controls="q2">How do I put the scooter in my name?<i></i></button></h3><div class="ans" id="q2"><div><p>The seller hands in a change of ownership form (NCO). You hand in a registration form (RLV) with your ID and the registration certificate, within 21 days. You may also need a roadworthy certificate, so check with your licensing office first. The <a href="https://www.westerncape.gov.za/service/vehicle-registration">Western Cape registration page</a> lists what to bring.</p></div></div></div>
+        <div class="qa"><h3><button aria-expanded="false" aria-controls="q3">Automatic or gears?<i></i></button></h3><div class="ans" id="q3"><div><p>Automatics such as the Primavera and GTS are twist and go, which suits a first scooter. Older models such as the PX change gear with the left hand. They take practice, and that's half the fun.</p></div></div></div>
+        <div class="qa"><h3><button aria-expanded="false" aria-controls="q4">What engine size suits Cape Town?<i></i></button></h3><div class="ans" id="q4"><div><p>For the city and the beachfront, 125cc or 150cc is plenty. If you'll often carry a passenger, climb the mountain roads or use the freeway, look at a bigger engine.</p></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" data-key="contact">
+    <div class="contact-in">
+      <h2>The seat's free</h2>
+      <p class="lead">Tell us which scooter you like, or what you're hoping to find.</p>
+      <form id="ask" novalidate>
+        <label for="fName">Your name</label><input id="fName" name="name" autocomplete="name" required>
+        <label for="fBike">Scooter</label><select id="fBike" name="bike"><option value="">I'm still looking</option></select>
+        <label for="fMsg">Message</label><textarea id="fMsg" name="message" rows="3" required></textarea>
+        <p class="form-msg" id="formMsg" role="status"></p>
+        <span class="mag" data-mag><button class="btn yellow" type="submit" id="send">Send on WhatsApp</button></span>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer data-key="foot">
+  <p class="big" id="big" aria-hidden="true">RA VESPAS</p>
+  <div class="foot-row"><p>Used Vespas, Cape Town, South Africa</p><p>RA VESPAS is an independent seller and isn't connected to Piaggio, which owns the Vespa name.</p></div>
+</footer>
+
+<div class="dash" id="dash">
+  <div class="gauge" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M14 50a25 25 0 1 1 36 0" pathLength="100"/><path class="go" id="gaugeArc" d="M14 50a25 25 0 1 1 36 0" pathLength="100"/><line id="needle" x1="32" y1="33" x2="32" y2="15"/></svg><span id="clock">07:00</span></div>
+  <button id="hoot">Hoot</button><button id="snd" aria-pressed="false">Sound off</button>
+</div>
+
+<div class="c-ring" aria-hidden="true"><i></i><span></span></div><div class="c-dot" aria-hidden="true"></div>
+
+<script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/" } }</script>
+<script type="module" src="js/main.js?v=7"></script>
+</body>
+</html>
